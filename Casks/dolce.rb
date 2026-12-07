@@ -1,6 +1,6 @@
 cask "dolce" do
-  version "0.4.2"
-  sha256 "ad21e0fb594a761a06d753c6e3d83ff8d228841297470dde5737ad04e4870833"
+  version "0.5.0"
+  sha256 "b72f472582fd4e63ae956b36de47b3f97bb2db72c53cf2c634d44e148aa75dea"
 
   url "https://cf-bucket.begbie.com/dolce/Dolce-v#{version}.dmg"
   name "Dolce"
